@@ -1,7 +1,7 @@
 {
- "codigo": 4,
- "nome": "1.3",
- "arquivo": "LaserEmCasa-4.apk",
- "sha256": "55f699c88ff05a36d9dab7cc24c4d671f36082145380e8773532593566cb697c",
- "novidades": "Tiro mais rápido, mira melhor e tela limpa: só aparece o dano."
+ "codigo": 5,
+ "nome": "1.4",
+ "arquivo": "LaserEmCasa-5.apk",
+ "sha256": "e29bc8246b0315cb96547f448da05043e6c96d56e7e06ba2bde02029d95d1c92",
+ "novidades": "Não trava mais na mira. O tiro acompanha o giro do celular e acerta melhor."
 }
