@@ -1,7 +1,7 @@
 {
- "codigo": 3,
- "nome": "1.2",
- "arquivo": "LaserEmCasa-3.apk",
- "sha256": "608dcf20602146151bca74b7522f64351daf08551ce613d633d8e31075f08369",
- "novidades": "Mira nova que reconhece o corpo e a cabeça. O dano agora pega."
+ "codigo": 4,
+ "nome": "1.3",
+ "arquivo": "LaserEmCasa-4.apk",
+ "sha256": "55f699c88ff05a36d9dab7cc24c4d671f36082145380e8773532593566cb697c",
+ "novidades": "Tiro mais rápido, mira melhor e tela limpa: só aparece o dano."
 }
