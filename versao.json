@@ -1,7 +1,7 @@
 {
- "codigo": 5,
- "nome": "1.4",
- "arquivo": "LaserEmCasa-5.apk",
- "sha256": "e29bc8246b0315cb96547f448da05043e6c96d56e7e06ba2bde02029d95d1c92",
- "novidades": "Não trava mais na mira. O tiro acompanha o giro do celular e acerta melhor."
+ "codigo": 6,
+ "nome": "2.0",
+ "arquivo": "LaserEmCasa-6.apk",
+ "sha256": "038ee0b1c3e2f233e0ad8e1af9fdf7437d552b3fc907c55c7792a34a7383ed64",
+ "novidades": "De 2 a 6 jogadores, equipes, 3 armas e o jogo sabe quem é quem pela cor da camisa."
 }
